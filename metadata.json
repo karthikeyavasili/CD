@@ -1,0 +1,6 @@
+{
+  "name": "GrammarLens — Multi-Method Compiler Parser & Analyzer",
+  "description": "Interactive compiler theory workbench that analyzes Context-Free Grammars and traces six parsing methods: LL(1), Recursive Descent, Shift-Reduce, SLR, LALR, and Canonical LR(1).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
